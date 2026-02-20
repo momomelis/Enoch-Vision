@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE PROTOCOL — Live Status</title>
+  <link rel="stylesheet" href="styles/protocol.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-badge">LIVE</div>
+      <h1 class="site-title">THE PROTOCOL</h1>
+      <p class="site-tagline">"The code is deployed. The DAO is active. The sovereignty is irreversible."</p>
+    </div>
+  </header>
+
+  <main class="main-content">
+
+    <!-- Metrics Grid -->
+    <section class="metrics-grid" aria-label="Live Statistics">
+
+      <div class="metric-card" id="card-treasury">
+        <div class="metric-label">DAO TREASURY</div>
+        <div class="metric-value" id="treasury-value">
+          <span class="metric-prefix">$</span><span id="treasury-amount">0</span>
+        </div>
+        <div class="metric-unit">SOL</div>
+        <div class="metric-sub">Real-time balance</div>
+        <div class="metric-indicator"></div>
+      </div>
+
+      <div class="metric-card" id="card-sensors">
+        <div class="metric-label">SENSORS DEPLOYED</div>
+        <div class="metric-value" id="sensors-value">
+          <span id="sensors-count">0</span>
+        </div>
+        <div class="metric-unit">units</div>
+        <div class="metric-sub">Network coverage</div>
+        <div class="metric-indicator"></div>
+      </div>
+
+      <div class="metric-card" id="card-members">
+        <div class="metric-label">GOVERNANCE MEMBERS</div>
+        <div class="metric-value" id="members-value">
+          <span id="members-count">0</span>
+        </div>
+        <div class="metric-unit">wallets</div>
+        <div class="metric-sub">Live count</div>
+        <div class="metric-indicator"></div>
+      </div>
+
+      <div class="metric-card" id="card-proposals">
+        <div class="metric-label">ACTIVE PROPOSALS</div>
+        <div class="metric-value" id="proposals-value">
+          <span id="proposals-count">0</span>
+        </div>
+        <div class="metric-unit">pending votes</div>
+        <div class="metric-sub">
+          <a href="https://app.realms.today/realm/ENOCH" class="dao-link" target="_blank" rel="noopener noreferrer">
+            → View DAO Governance
+          </a>
+        </div>
+        <div class="metric-indicator"></div>
+      </div>
+
+    </section>
+
+    <!-- Activity Feed -->
+    <section class="activity-section" aria-label="Recent Activity">
+      <div class="activity-header">
+        <h2 class="activity-title">RECENT ACTIVITY</h2>
+        <span class="activity-live-dot"></span>
+      </div>
+      <ul class="activity-feed" id="activity-feed" role="log" aria-live="polite">
+        <!-- Populated by JS -->
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a
+        href="https://explorer.solana.com/address/EnochProtocol1111111111111111111111111111111"
+        class="explorer-link"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Verify on-chain →
+      </a>
+      <p class="footer-note">All governance is transparent. All transactions are immutable.</p>
+    </div>
+  </footer>
+
+  <script src="scripts/protocol.js"></script>
+</body>
+</html>
